@@ -1,0 +1,14 @@
+Modelo Ganador: LogReg_C1.0
+Test Accuracy: 0.5238 | Test F1-Score: 0.5208
+
+              precision    recall  f1-score   support
+
+           0     0.6554    0.6980    0.6760      1000
+           1     0.4409    0.4510    0.4459      1000
+           2     0.4037    0.3750    0.3888      1000
+           3     0.4644    0.4300    0.4465      1000
+           4     0.6291    0.6650    0.6466      1000
+
+    accuracy                         0.5238      5000
+   macro avg     0.5187    0.5238    0.5208      5000
+weighted avg     0.5187    0.5238    0.5208      5000
